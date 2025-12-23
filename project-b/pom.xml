@@ -57,7 +57,7 @@
         <kaptcha.version>2.3.2</kaptcha.version>
 
         <!-- swagger -->
-        <swagger.core.version>1.6.6</swagger.core.version>
+        <swagger.core.version>1.6.16</swagger.core.version>
         <swagger.core.v3.version>2.1.2</swagger.core.v3.version>
 
         <ip2region.version>2.6.6</ip2region.version>
