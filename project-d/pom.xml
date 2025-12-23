@@ -22,7 +22,7 @@
         <fastjson.version>2.0.34</fastjson.version>
         <easyexcel.version>3.3.2</easyexcel.version>
         <oshi.version>6.4.3</oshi.version>
-        <commons.io.version>2.11.0</commons.io.version>
+        <commons.io.version>2.21.0</commons.io.version>
         <commons.collections.version>3.2.2</commons.collections.version>
         <poi.version>4.1.2</poi.version>
         <velocity.version>2.3</velocity.version>
