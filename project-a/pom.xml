@@ -114,7 +114,7 @@
         <mockito-inline.version>4.8.0</mockito-inline.version>
 
         <spring-cloud-alibaba.version>2021.0.5.0</spring-cloud-alibaba.version>
-        <sentinel.version>1.8.6</sentinel.version>
+        <sentinel.version>1.8.9-preview</sentinel.version>
         <seata.version>1.6.1</seata.version>
         <nacos.client.version>2.2.0</nacos.client.version>
         <dubbo.version>3.1.7</dubbo.version>
