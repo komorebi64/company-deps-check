@@ -58,7 +58,7 @@
         <!-- 其它 -->
         <fastjson.version>1.2.83</fastjson.version>
         <mapstruct.version>1.5.3.Final</mapstruct.version>
-        <ttl.version>2.10.2</ttl.version>
+        <ttl.version>2.14.5</ttl.version>
         <hutool.version>5.8.11</hutool.version>
         <!-- excel -->
         <easyexcel.version>3.3.2</easyexcel.version>
