@@ -47,7 +47,7 @@
         <fastjson.version>1.2.83</fastjson.version>
         <mapstruct.version>1.5.3.Final</mapstruct.version>
         <hutool.version>5.8.25</hutool.version>
-        <commons-fileupload.version>1.5</commons-fileupload.version>
+        <commons-fileupload.version>1.6.0</commons-fileupload.version>
         <commons-lang3.version>3.12.0</commons-lang3.version>
         <!-- excel -->
         <easyexcel.version>3.3.2</easyexcel.version>
