@@ -91,7 +91,7 @@
         <jodconverter.version>4.2.0</jodconverter.version>
         <libreoffice.version>6.4.3</libreoffice.version>
 
-        <easy-trans.version>2.1.6</easy-trans.version>
+        <easy-trans.version>3.0.6</easy-trans.version>
 
         <jasypt-spring-boot-starter.version>3.0.4</jasypt-spring-boot-starter.version>
         <justauth.version>1.4.0</justauth.version>
