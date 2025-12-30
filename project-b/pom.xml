@@ -22,7 +22,7 @@
         <!-- mybatis-plus -->
         <mybatis-plus.version>3.5.7</mybatis-plus.version>
         <mybatis-plus-generator.version>3.5.7</mybatis-plus-generator.version>
-        <dynamic-datasource.version>3.6.1</dynamic-datasource.version>
+        <dynamic-datasource.version>4.5.0</dynamic-datasource.version>
 
         <!-- 数据源以及数据库驱动 -->
         <druid-spring-boot-starter.version>1.2.18</druid-spring-boot-starter.version>
