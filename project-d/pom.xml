@@ -19,7 +19,7 @@
         <bitwalker.version>1.21</bitwalker.version>
         <kaptcha.version>2.3.3</kaptcha.version>
         <pagehelper.boot.version>2.1.1</pagehelper.boot.version>
-        <fastjson.version>2.0.34</fastjson.version>
+        <fastjson.version>2.0.60</fastjson.version>
         <easyexcel.version>3.3.2</easyexcel.version>
         <oshi.version>6.4.3</oshi.version>
         <commons.io.version>2.11.0</commons.io.version>
