@@ -18,7 +18,7 @@
         <maven-jar-plugin.version>3.1.1</maven-jar-plugin.version>
         <bitwalker.version>1.21</bitwalker.version>
         <kaptcha.version>2.3.3</kaptcha.version>
-        <pagehelper.boot.version>1.4.7</pagehelper.boot.version>
+        <pagehelper.boot.version>2.1.1</pagehelper.boot.version>
         <fastjson.version>2.0.34</fastjson.version>
         <easyexcel.version>3.3.2</easyexcel.version>
         <oshi.version>6.4.3</oshi.version>
