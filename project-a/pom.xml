@@ -71,7 +71,7 @@
         <knife4j.version>3.0.3</knife4j.version>
 
         <!-- http请求客户端 -->
-        <forest-spring-boot-starter.version>1.5.28</forest-spring-boot-starter.version>
+        <forest-spring-boot-starter.version>1.8.0</forest-spring-boot-starter.version>
 
         <!-- 文件服务相关 -->
         <aliyun.oss.version>3.11.1</aliyun.oss.version>
