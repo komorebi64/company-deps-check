@@ -88,7 +88,7 @@
 
         <jsoup.version>1.14.3</jsoup.version>
 
-        <jodconverter.version>4.2.0</jodconverter.version>
+        <jodconverter.version>4.4.11</jodconverter.version>
         <libreoffice.version>6.4.3</libreoffice.version>
 
         <easy-trans.version>2.1.6</easy-trans.version>
