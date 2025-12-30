@@ -34,7 +34,7 @@
         <resilience4j.version>1.7.0</resilience4j.version>
 
         <!-- 工作流 -->
-        <flowable.version>6.8.0</flowable.version>
+        <flowable.version>6.8.1</flowable.version>
 
         <!-- 三方云服务相关 -->
         <aliyun-java-sdk-core.version>4.5.25</aliyun-java-sdk-core.version>
